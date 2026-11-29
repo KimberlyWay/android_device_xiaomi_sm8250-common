@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     PixelOS alioth local translation (RU).
+
+     Upstream ships no values-ru variant of this file in any language. This is a local
+     stopgap; drop it once upstream/crowdin ships an official RU translation for the
+     same string names.
+
+     Copyright (C) 2020-2022 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Thermal Profiles -->
+    <string name="thermal_title">Тепловые профили</string>
+    <string name="thermal_summary">Настроить тепловые профили для отдельных приложений для оптимальной производительности</string>
+    <string name="thermal_default">По умолчанию</string>
+    <string name="thermal_benchmark">Бенчмарк</string>
+    <string name="thermal_browser">Браузер</string>
+    <string name="thermal_camera">Камера</string>
+    <string name="thermal_dialer">Телефон</string>
+    <string name="thermal_gaming">Игры</string>
+    <string name="thermal_streaming">Стриминг</string>
+
+    <!-- Touch Control Settings -->
+    <string name="touch_control_title">Управление сенсором</string>
+    <string name="touch_game_mode_title">Включить</string>
+    <string name="touch_response_title">Отклик</string>
+    <string name="touch_response_summary">Управление откликом сенсора</string>
+    <string name="touch_sensitivity_title">Чувствительность</string>
+    <string name="touch_sensitivity_summary">Управление чувствительностью сенсора для повторных касаний</string>
+    <string name="touch_resistant_title">Зона нечувствительности</string>
+    <string name="touch_resistant_summary">Снизить чувствительность сенсора у краёв экрана, чтобы избежать случайных срабатываний</string>
+
+    <!-- DC dimming settings -->
+    <string name="dc_dimming_enable_title">Режим защиты от мерцания</string>
+    <string name="dc_dimming_enable_summary">DC Dimming снижает усталость глаз при слабом освещении (учтите: снижает качество изображения)</string>
+    <string name="dc_dimming_enable_summary_not_supported">DC Dimming сейчас не поддерживается ядром</string>
+
+    <!-- True tone settings -->
+    <string name="screen_true_color_title">True Tone</string>
+    <string name="screen_true_color_summary">Автоматически подстраивать цвета экрана под окружающее освещение, делая их более естественными и мягкими</string>
+
+    <!-- Sunlight mode settings -->
+    <string name="sunlight_mode_title">Режим солнечного света</string>
+    <string name="sunlight_mode_summary">Настраивать цвета и контраст экрана при ярком свете для улучшения читаемости, когда авто-яркость выключена</string>
+
+    <!-- AOD brightness settings -->
+    <string name="doze_brightness_title">Яркость AOD</string>
+    <string name="doze_brightness_summary">Настройка яркости экрана для режима Always-On Display</string>
+    <string name="doze_brightness_adaptive">Автоматически (по датчику)</string>
+    <string name="doze_brightness_high">Высокая яркость (170 нит)</string>
+    <string name="doze_brightness_low">Низкая яркость (10 нит)</string>
+
+    <!--Display settings fragment -->
+    <string name="display_settings_title">Расширенные функции экрана</string>
+    <string name="display_settings_summary">Улучшения экрана и расширенное управление</string>
+
+    <!-- AI Master Picture Engine -->
+    <string name="screen_enhance_engine_title">AI Master Picture Engine</string>
+    <string name="screen_enhance_engine_summary">Улучшение качества видео и компенсация движения</string>
+    <string name="screen_enhance_engine_features_category">Возможности движка</string>
+    <string name="screen_enhance_engine_omx_hint">Внимание: эта функция зависит от аппаратного движка VPP и действует только тогда, когда видеоплеер использует OMX-декодер.</string>
+    <string name="screen_enhance_engine_s2h_title">Улучшение качества видео</string>
+    <string name="screen_enhance_engine_s2h_summary">Умное улучшение качества видео с преобразованием SDR в HDR, делающее изображение более живым.</string>
+    <string name="screen_enhance_engine_memc_title">Динамическая компенсация изображения</string>
+    <string name="screen_enhance_engine_memc_summary">Компенсация движения в реальном времени (MEMC) для видео с низкой частотой кадров, делающая воспроизведение более плавным.\nВключение этой функции немного увеличивает расход энергии.</string>
+    <string name="vpp_apps_category_title">Настройки приложений</string>
+    <string name="vpp_select_apps_title">Управление видеоприложениями</string>
+    <string name="vpp_select_apps_summary_none">Приложения не выбраны</string>
+    <string name="vpp_select_apps_summary_count">Выбрано приложений: %d</string>
+    <string name="vpp_select_apps_dialog_title">Выберите видеоприложения</string>
+</resources>
